@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<head>
+<script language = "javascript">
+
+function calculateAnswer() {
+	var inputNum1;
+	var inputNum2;
+	
+	inputNum1 = prompt('Enter the larger number: ', 0);
+	inputNum2 = prompt('Enter the smaller number: ', 0);
+	var outputTotal = inputNum1 - inputNum2;
+	alert('Answer is: ' + outputTotal);
+	
+}
+
+</script>
+</head>
+
+<body>
+<form name = "myForm">
+	<h1><p>Subtracting Numbers</p>
+	    <p> You will be asked for two numbers</p>
+		<p>You will be shown the difference between the numbers</p></h1>
+		
+<input type = "button" value ="Start" onclick="calculateAnswer()";>
+</body>
+</html>
+
+<head>
+<script language = "javascript">
+
+function calculateMultiply() {
+	var inputNum1;
+	var inputNum2;
+	
+	inputNum1 = prompt('Enter the larger number: ', 0);
+	inputNum2 = prompt('Enter the smaller number: ', 0);
+	var outputTotal = inputNum1 * inputNum2;
+	alert('Answer is: ' + outputTotal);
+	
+}
+
+</script>
+</head>
+
+<body>
+<form name = "myForm">
+	<h1><p>Multiplying Numbers</p>
+	    <p> You will be asked for two numbers</p>
+		<p>You will be shown the multiplication of the numbers</p></h1>
+		
+<input type = "button" value ="Start" onclick="calculateMultiply()";>
+</body>
+</html>
+
+
+<head>
+<script language = "javascript">
+
+function calculateAnswer() {
+	var inputNum1;
+	var inputNum2;
+	
+	inputNum1 = prompt('Enter the larger number: ', 0);
+	inputNum2 = prompt('Enter the smaller number: ', 0);
+	var outputTotal = inputNum1 / inputNum2;
+	alert('Answer is: ' + outputTotal);
+	
+}
+
+</script>
+</head>
+
+<body>
+<form name = "myForm">
+	<h1><p>Dividing Numbers</p>
+	    <p> You will be asked for two numbers</p>
+		<p>You will be shown the division of the numbers</p></h1>
+		
+<input type = "button" value ="Start" onclick="calculateAnswer()";>
+</body>
+</html>
+</html>
+
+
+<head>
+<script language = "javascript">
+
+function calculateAnswer() {
+	var inputNum1;
+	var inputNum2;
+	
+	inputNum1 = prompt('Enter the larger number: ', 0);
+	inputNum2 = prompt('Enter the smaller number: ', 0);
+	var outputTotal = Number(inputNum1) + Number(inputNum2);
+	alert('Answer is: ' + outputTotal);
+	
+}
+
+</script>
+</head>
+
+<body>
+<form name = "myForm">
+	<h1><p>Addition</p>
+	    <p> You will be asked for two numbers</p>
+		<p>You will be shown the addition</p></h1>
+		
+<input type = "button" value ="Start" onclick="calculateAnswer()";>
+</body>
+</html>
+
+<head>
+<script language = "javascript">
+
+function calculateNameAnswer() {
+	var inputName1;
+	var inputName2;
+	
+	inputName1 = prompt('Enter your first name: ', );
+	inputName2 = prompt('Enter your second name: ', );
+	var outputTotal = inputName1 + " " + inputName2;
+	alert('Your name is: ' + outputTotal);
+	
+}
+
+</script>
+</head>
+
+<body>
+<form name = "myForm">
+	<h1><p>Name</p>
+	    <p> You will be asked for two names</p>
+		<p>You will be shown the full name</p></h1>
+		
+<input type = "button" value ="Start" onclick="calculateNameAnswer()";>
+</body>
+</html>
